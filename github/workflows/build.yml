@@ -11,3 +11,4 @@ jobs:
            - run: npm install
            - run: npm install --save moment
            - run: node app.js
+              working-directory: LAB02
